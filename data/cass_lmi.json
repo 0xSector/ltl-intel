@@ -1,6 +1,6 @@
 {
   "note": "Scraped from public monthly releases. CASS Information Systems, Logistics Managers' Index, American Trucking Associations.",
-  "fetched_at": "2026-11-24T01:19:04.535034Z",
+  "fetched_at": "2026-12-01T04:18:08.771264Z",
   "cass": {
     "shipments_index": 1.056,
     "expenditures_index": 4.01,
@@ -8,12 +8,15 @@
     "source_url": "https://www.cassinfo.com/freight-audit-payment/cass-transportation-indexes/october-2026"
   },
   "lmi": {
-    "headline": 70.7,
-    "period_slug": "october-2026",
-    "source_url": "https://www.the-lmi.com/october-2026-logistics-managers-index.html"
+    "headline": 70.4,
+    "period_slug": "november-2026",
+    "source_url": "https://www.the-lmi.com/november-2026-logistics-managers-index.html"
   },
   "ata": {
-    "error": "no ATA tonnage links found"
+    "tonnage_index": 114.0,
+    "mom_pct": 1.8,
+    "yoy_pct": null,
+    "source_url": "https://www.trucking.org/news-insights/ata-truck-tonnage-index-declined-18-october"
   },
   "indicators": {
     "CASS_Shipments": {
@@ -23,7 +26,12 @@
       "latest": 4.01
     },
     "LMI_Headline": {
-      "latest": 70.7
+      "latest": 70.4
+    },
+    "ATA_Tonnage": {
+      "latest": 114.0,
+      "mom_pct": 1.8,
+      "yoy_pct": null
     }
   }
 }
