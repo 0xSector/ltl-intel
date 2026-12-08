@@ -1,7 +1,7 @@
 {
   "note": "Parsed from FMCSA SAFER public company snapshot HTML. 24-month rolling inspection/crash counts.",
   "source_url_pattern": "https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&query_type=queryCarrierSnapshot&query_param=USDOT&query_string={DOT}",
-  "fetched_at": "2026-12-01T04:18:08.687990Z",
+  "fetched_at": "2026-12-08T03:14:58.009062Z",
   "carriers": [
     {
       "legal_name": "OLD DOMINION FREIGHT LINE INC",
@@ -10,27 +10,27 @@
       "mcs150_date": "09/15/2026",
       "inspections_24mo": {
         "vehicle": 2779,
-        "driver": 4360,
-        "hazmat": 1386,
+        "driver": 4361,
+        "hazmat": 1382,
         "iep": 0
       },
       "out_of_service_24mo": {
-        "vehicle": 222,
+        "vehicle": 220,
         "driver": 24,
-        "hazmat": 24,
+        "hazmat": 23,
         "iep": 0
       },
       "out_of_service_pct": {
-        "vehicle": 8.0,
+        "vehicle": 7.9,
         "driver": 0.6,
         "hazmat": 1.7,
         "iep": 0.0
       },
       "crashes_24mo": {
         "fatal": 17,
-        "injury": 176,
-        "tow": 349,
-        "total": 542
+        "injury": 178,
+        "tow": 344,
+        "total": 539
       },
       "safety_rating": {
         "rating_date": "09/29/1995",
@@ -47,28 +47,28 @@
       "drivers": 7315,
       "mcs150_date": "05/05/2026",
       "inspections_24mo": {
-        "vehicle": 2865,
-        "driver": 4015,
-        "hazmat": 1536,
+        "vehicle": 2872,
+        "driver": 4028,
+        "hazmat": 1550,
         "iep": 0
       },
       "out_of_service_24mo": {
-        "vehicle": 406,
+        "vehicle": 404,
         "driver": 32,
         "hazmat": 41,
         "iep": 0
       },
       "out_of_service_pct": {
-        "vehicle": 14.2,
+        "vehicle": 14.1,
         "driver": 0.8,
-        "hazmat": 2.7,
+        "hazmat": 2.6,
         "iep": 0.0
       },
       "crashes_24mo": {
         "fatal": 10,
-        "injury": 120,
-        "tow": 268,
-        "total": 398
+        "injury": 117,
+        "tow": 266,
+        "total": 393
       },
       "safety_rating": {
         "rating_date": "01/29/1991",
@@ -85,15 +85,15 @@
       "drivers": 13358,
       "mcs150_date": "09/28/2026",
       "inspections_24mo": {
-        "vehicle": 3097,
-        "driver": 4639,
+        "vehicle": 3107,
+        "driver": 4645,
         "hazmat": 1337,
         "iep": 0
       },
       "out_of_service_24mo": {
-        "vehicle": 384,
+        "vehicle": 386,
         "driver": 34,
-        "hazmat": 26,
+        "hazmat": 25,
         "iep": 0
       },
       "out_of_service_pct": {
@@ -104,9 +104,9 @@
       },
       "crashes_24mo": {
         "fatal": 15,
-        "injury": 193,
+        "injury": 192,
         "tow": 409,
-        "total": 617
+        "total": 616
       },
       "safety_rating": {
         "rating_date": "12/22/1994",
@@ -123,27 +123,27 @@
       "drivers": 8821,
       "mcs150_date": "07/29/2025",
       "inspections_24mo": {
-        "vehicle": 2745,
+        "vehicle": 2749,
         "driver": 4617,
-        "hazmat": 1162,
+        "hazmat": 1161,
         "iep": 0
       },
       "out_of_service_24mo": {
-        "vehicle": 437,
+        "vehicle": 440,
         "driver": 40,
         "hazmat": 35,
         "iep": 0
       },
       "out_of_service_pct": {
-        "vehicle": 15.9,
+        "vehicle": 16.0,
         "driver": 0.9,
         "hazmat": 3.0,
         "iep": 0.0
       },
       "crashes_24mo": {
         "fatal": 9,
-        "injury": 209,
-        "tow": 374,
+        "injury": 207,
+        "tow": 376,
         "total": 592
       },
       "safety_rating": {
@@ -161,13 +161,13 @@
       "drivers": 6667,
       "mcs150_date": "05/22/2024",
       "inspections_24mo": {
-        "vehicle": 1576,
-        "driver": 2443,
-        "hazmat": 676,
+        "vehicle": 1579,
+        "driver": 2444,
+        "hazmat": 678,
         "iep": 0
       },
       "out_of_service_24mo": {
-        "vehicle": 190,
+        "vehicle": 191,
         "driver": 20,
         "hazmat": 12,
         "iep": 0
@@ -180,9 +180,9 @@
       },
       "crashes_24mo": {
         "fatal": 7,
-        "injury": 115,
-        "tow": 214,
-        "total": 336
+        "injury": 114,
+        "tow": 212,
+        "total": 333
       },
       "safety_rating": {
         "rating_date": "11/01/1994",
@@ -199,28 +199,28 @@
       "drivers": 11335,
       "mcs150_date": "01/30/2026",
       "inspections_24mo": {
-        "vehicle": 8512,
-        "driver": 15130,
-        "hazmat": 510,
+        "vehicle": 8549,
+        "driver": 15188,
+        "hazmat": 516,
         "iep": 2
       },
       "out_of_service_24mo": {
-        "vehicle": 1551,
+        "vehicle": 1561,
         "driver": 97,
         "hazmat": 5,
         "iep": 0
       },
       "out_of_service_pct": {
-        "vehicle": 18.2,
+        "vehicle": 18.3,
         "driver": 0.6,
         "hazmat": 1.0,
         "iep": 0.0
       },
       "crashes_24mo": {
         "fatal": 10,
-        "injury": 219,
-        "tow": 472,
-        "total": 701
+        "injury": 220,
+        "tow": 468,
+        "total": 698
       },
       "safety_rating": {
         "rating_date": "02/20/2003",
@@ -237,9 +237,9 @@
       "drivers": 4379,
       "mcs150_date": "08/06/2025",
       "inspections_24mo": {
-        "vehicle": 2376,
-        "driver": 3562,
-        "hazmat": 1000,
+        "vehicle": 2391,
+        "driver": 3575,
+        "hazmat": 1003,
         "iep": 0
       },
       "out_of_service_24mo": {
@@ -249,16 +249,16 @@
         "iep": 0
       },
       "out_of_service_pct": {
-        "vehicle": 16.7,
+        "vehicle": 16.6,
         "driver": 1.1,
         "hazmat": 2.7,
         "iep": 0.0
       },
       "crashes_24mo": {
         "fatal": 5,
-        "injury": 55,
+        "injury": 54,
         "tow": 123,
-        "total": 183
+        "total": 182
       },
       "safety_rating": {
         "rating_date": "07/01/2002",
@@ -275,28 +275,28 @@
       "drivers": 10946,
       "mcs150_date": "07/11/2026",
       "inspections_24mo": {
-        "vehicle": 4424,
-        "driver": 6463,
-        "hazmat": 2784,
+        "vehicle": 4425,
+        "driver": 6474,
+        "hazmat": 2785,
         "iep": 0
       },
       "out_of_service_24mo": {
-        "vehicle": 604,
+        "vehicle": 600,
         "driver": 38,
-        "hazmat": 60,
+        "hazmat": 59,
         "iep": 0
       },
       "out_of_service_pct": {
-        "vehicle": 13.7,
+        "vehicle": 13.6,
         "driver": 0.6,
-        "hazmat": 2.2,
+        "hazmat": 2.1,
         "iep": 0.0
       },
       "crashes_24mo": {
         "fatal": 24,
-        "injury": 195,
-        "tow": 363,
-        "total": 582
+        "injury": 197,
+        "tow": 366,
+        "total": 587
       },
       "safety_rating": {
         "rating_date": "05/02/1990",
@@ -313,9 +313,9 @@
       "drivers": 3895,
       "mcs150_date": "03/30/2026",
       "inspections_24mo": {
-        "vehicle": 1191,
-        "driver": 1913,
-        "hazmat": 615,
+        "vehicle": 1185,
+        "driver": 1908,
+        "hazmat": 616,
         "iep": 0
       },
       "out_of_service_24mo": {
@@ -325,16 +325,16 @@
         "iep": 0
       },
       "out_of_service_pct": {
-        "vehicle": 9.3,
+        "vehicle": 9.4,
         "driver": 0.3,
         "hazmat": 3.1,
         "iep": 0.0
       },
       "crashes_24mo": {
         "fatal": 6,
-        "injury": 72,
+        "injury": 74,
         "tow": 101,
-        "total": 179
+        "total": 181
       },
       "safety_rating": {
         "rating_date": "08/30/1995",
